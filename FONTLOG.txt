@@ -1,0 +1,36 @@
+JetGothic font log
+=================
+2026-12-27: JetGothic 0.60.
+Transparence1 — derivative design and outline changes; all upstream contributions retained.
+ChillDINGothic / ChillDIN — Warren2060 / ChillType (https://github.com/Warren2060/ChillDIN-ChillDINGothic).
+Inherited Latin: D-DIN — Copyright 2017 Datto Inc.; design Charles Nix (Monotype).
+D-DIN original package readme and fontlog: https://github.com/amcchord/datto-d-din
+Regional Han: Noto Sans CJK (Adobe and Google).
+Japanese forms and supplemental references: M+ FONTS Project Authors.
+Hangul: Hada Type Foundry; all its inherited notices appear in LICENSE and licenses/COPYRIGHT-Hada.txt.
+No author endorsement is implied. All font software is distributed under SIL OFL 1.1.
+
+繁體中文
+========
+2026-12-27：JetGothic 0.60。
+Transparence1 負責衍生設計及輪廓修改，保留所有上游貢獻。
+ChillDINGothic／ChillDIN：Warren2060／ChillType（https://github.com/Warren2060/ChillDIN-ChillDINGothic）。
+沿用拉丁字形：D-DIN，著作權為 2017 Datto Inc.，Charles Nix（Monotype）設計。原始套件及字型紀錄：https://github.com/amcchord/datto-d-din。
+區域漢字：Noto Sans CJK（Adobe 與 Google）；日語字形與補充參考：M+ FONTS Project Authors；諺文：Hada Type Foundry，所有上游聲明見 LICENSE 及 licenses/COPYRIGHT-Hada.txt。上述署名不表示原作者背書。所有字型軟體均依 SIL OFL 1.1 散布。
+
+日本語
+======
+2026-12-27：JetGothic 0.60。
+Transparence1 は派生デザインと輪郭の修正を担当し、派生元の貢献をすべて保持しています。
+ChillDINGothic／ChillDIN：Warren2060／ChillType（https://github.com/Warren2060/ChillDIN-ChillDINGothic）。
+継承した欧文：D-DIN（Copyright 2017 Datto Inc.、Charles Nix［Monotype］によるデザイン）。元のパッケージとフォントログ：https://github.com/amcchord/datto-d-din。
+地域別漢字：Noto Sans CJK（Adobe と Google）。日本語字形および追加参考資料：M+ FONTS Project Authors。ハングル：Hada Type Foundry。継承した著作権表示は LICENSE と licenses/COPYRIGHT-Hada.txt に記載。原作者による推奨・承認を意味するものではありません。フォントソフトウェアは SIL OFL 1.1 で配布します。
+
+한국어
+======
+2026-12-27: JetGothic 0.60.
+Transparence1은 파생 디자인과 윤곽 수정을 담당하며, 원본 프로젝트의 모든 기여를 보존합니다.
+ChillDINGothic / ChillDIN: Warren2060 / ChillType (https://github.com/Warren2060/ChillDIN-ChillDINGothic).
+계승한 라틴 문자: D-DIN (Copyright 2017 Datto Inc., Charles Nix[Monotype] 디자인). 원본 패키지 및 글꼴 기록: https://github.com/amcchord/datto-d-din.
+지역별 한자: Noto Sans CJK(Adobe 및 Google). 일본어 자형 및 추가 참고 자료: M+ FONTS Project Authors. 한글: Hada Type Foundry. 계승한 모든 저작권 표시는 LICENSE와 licenses/COPYRIGHT-Hada.txt에 수록되어 있습니다. 원저작자의 추천이나 보증을 의미하지 않습니다. 모든 글꼴 소프트웨어는 SIL OFL 1.1에 따라 배포합니다.
+
