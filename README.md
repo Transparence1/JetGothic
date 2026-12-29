@@ -5,10 +5,10 @@
 [授權說明](licenses/LICENSE-GUIDE.md#繁體中文) · [ライセンス](licenses/LICENSE-GUIDE.md#日本語) · [라이선스](licenses/LICENSE-GUIDE.md#한국어) · [License](licenses/LICENSE-GUIDE.md#english)
 
 **台版字型 · 台湾版 · 대만판 · JetGothic TW**  
-[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
+[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF2](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
 
 **日版字型 · 日本版 · 일본판 · JetGothic JP**  
-[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
+[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF2](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
 
 [版本說明 · バージョン案内 · 버전 안내 · Version guide](versions/v0.60/VERSION.md)
 
@@ -57,10 +57,10 @@
 
 目前提供 [0.60](versions/v0.60) 版本的完整字型，每版收錄 44,108 個 Unicode 碼位。
 
-- **JetGothic TW（台版）**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
-- **JetGothic JP（日版）**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
+- **JetGothic TW（台版）**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF2](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
+- **JetGothic JP（日版）**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF2](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
 
-TTF 與 OTF 可安裝至電腦，任選一種即可；WOFF 為完整的網頁字型。更多字庫檢查與授權來源請參閱 [docs/](docs) 與 [多語授權說明](licenses/LICENSE-GUIDE.md)。
+TTF 與 OTF 可安裝至電腦，任選一種即可；WOFF 與 WOFF2 均為完整網頁字型；WOFF2 的檔案較小。更多字庫檢查與授權來源請參閱 [docs/](docs) 與 [多語授權說明](licenses/LICENSE-GUIDE.md)。
 
 ### 版本維護
 
@@ -121,10 +121,10 @@ TW版・JP版ともに、収録文字を **13,563** コードポイント拡充�
 
 バージョン [0.60](versions/v0.60) として、各版44,108コードポイントを収録した完全版フォントを提供しています。
 
-- **JetGothic TW（台湾版）**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
-- **JetGothic JP（日本版）**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
+- **JetGothic TW（台湾版）**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF2](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
+- **JetGothic JP（日本版）**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF2](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
 
-TTF または OTF のいずれかをデスクトップ環境にインストールできます。WOFF は全字形を収録したウェブ用フォントです。収録範囲やライセンスについては [docs/](docs) と [多言語ライセンス案内](licenses/LICENSE-GUIDE.md) をご覧ください。
+TTF または OTF のいずれかをデスクトップ環境にインストールできます。WOFF と WOFF2 は全字形を収録したウェブ用フォントです。WOFF2 はファイルサイズがより小さくなります。収録範囲やライセンスについては [docs/](docs) と [多言語ライセンス案内](licenses/LICENSE-GUIDE.md) をご覧ください。
 
 ### バージョン管理
 
@@ -185,10 +185,10 @@ TW판과 JP판 모두 문자 지원 범위를 **13,563**개 코드 포인트 확
 
 [0.60](versions/v0.60) 버전의 전체 글꼴을 제공합니다. 각 판에는 유니코드 코드 포인트 44,108개가 수록되어 있습니다.
 
-- **JetGothic TW(대만판)**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
-- **JetGothic JP(일본판)**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
+- **JetGothic TW(대만판)**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF2](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
+- **JetGothic JP(일본판)**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF2](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
 
-TTF와 OTF 중 하나를 데스크톱에 설치할 수 있습니다. WOFF는 전체 문자를 수록한 웹용 글꼴입니다. 문자 지원 범위와 라이선스에 관한 자세한 내용은 [docs/](docs) 및 [다국어 라이선스 안내](licenses/LICENSE-GUIDE.md)를 참조하세요.
+TTF와 OTF 중 하나를 데스크톱에 설치할 수 있습니다. WOFF와 WOFF2는 전체 문자를 수록한 웹용 글꼴입니다. WOFF2의 파일 크기가 더 작습니다. 문자 지원 범위와 라이선스에 관한 자세한 내용은 [docs/](docs) 및 [다국어 라이선스 안내](licenses/LICENSE-GUIDE.md)를 참조하세요.
 
 ### 버전 관리
 
@@ -239,10 +239,10 @@ Both editions expand the character repertoire by **13,563** codepoints: 2,389 Ha
 
 ### Download and installation
 
-- **JetGothic TW**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
-- **JetGothic JP**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
+- **JetGothic TW**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF2](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
+- **JetGothic JP**：[TTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [OTF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60) · [WOFF2](https://github.com/Transparence1/JetGothic/tree/main/versions/v0.60)
 
-Each complete font contains 44,108 mapped Unicode codepoints. Install either TTF or OTF for desktop use; WOFF contains the complete font for web use. Choose the appropriate regional edition. See [docs/](docs) for coverage and [Multilingual license guide](licenses/LICENSE-GUIDE.md) for licensing. Internal editable masters and maintenance tools are retained by the project maintainer.
+Each complete font contains 44,108 mapped Unicode codepoints. Install either TTF or OTF for desktop use; WOFF and WOFF2 both contain the complete font for web use, with WOFF2 offering smaller files. Choose the appropriate regional edition. See [docs/](docs) for coverage and [Multilingual license guide](licenses/LICENSE-GUIDE.md) for licensing. Internal editable masters and maintenance tools are retained by the project maintainer.
 
 ### License
 

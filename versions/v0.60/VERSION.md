@@ -1,10 +1,10 @@
 # JetGothic 0.60
 
 **台版字型 · 台湾版 · 대만판 · JetGothic TW**  
-[TTF](JetGothic-TW.ttf) · [OTF](JetGothic-TW.otf) · [WOFF](JetGothic-TW.woff)
+[TTF](JetGothic-TW.ttf) · [OTF](JetGothic-TW.otf) · [WOFF](JetGothic-TW.woff) · [WOFF2](JetGothic-TW.woff2)
 
 **日版字型 · 日本版 · 일본판 · JetGothic JP**  
-[TTF](JetGothic-JP.ttf) · [OTF](JetGothic-JP.otf) · [WOFF](JetGothic-JP.woff)
+[TTF](JetGothic-JP.ttf) · [OTF](JetGothic-JP.otf) · [WOFF](JetGothic-JP.woff) · [WOFF2](JetGothic-JP.woff2)
 
 ## 繁體中文
 
@@ -12,8 +12,8 @@
 
 目前版本：0.60（台版、日版）。
 
-- **台版完整字型**：[TTF](JetGothic-TW.ttf) · [OTF](JetGothic-TW.otf) · [WOFF](JetGothic-TW.woff)
-- **日版完整字型**：[TTF](JetGothic-JP.ttf) · [OTF](JetGothic-JP.otf) · [WOFF](JetGothic-JP.woff)
+- **台版完整字型**：[TTF](JetGothic-TW.ttf) · [OTF](JetGothic-TW.otf) · [WOFF](JetGothic-TW.woff) · [WOFF2](JetGothic-TW.woff2)
+- **日版完整字型**：[TTF](JetGothic-JP.ttf) · [OTF](JetGothic-JP.otf) · [WOFF](JetGothic-JP.woff) · [WOFF2](JetGothic-JP.woff2)
 - [授權說明](../../licenses/LICENSE-GUIDE.md)
 
 ## 日本語
@@ -22,8 +22,8 @@
 
 バージョン：0.60（TW版・JP版）。
 
-- **台湾版**：[TTF](JetGothic-TW.ttf) · [OTF](JetGothic-TW.otf) · [WOFF](JetGothic-TW.woff)
-- **日本版**：[TTF](JetGothic-JP.ttf) · [OTF](JetGothic-JP.otf) · [WOFF](JetGothic-JP.woff)
+- **台湾版**：[TTF](JetGothic-TW.ttf) · [OTF](JetGothic-TW.otf) · [WOFF](JetGothic-TW.woff) · [WOFF2](JetGothic-TW.woff2)
+- **日本版**：[TTF](JetGothic-JP.ttf) · [OTF](JetGothic-JP.otf) · [WOFF](JetGothic-JP.woff) · [WOFF2](JetGothic-JP.woff2)
 - [ライセンス案内](../../licenses/LICENSE-GUIDE.md)
 
 ## 한국어
@@ -32,8 +32,8 @@
 
 버전: 0.60 (TW판·JP판).
 
-- **대만판 전체 글꼴**：[TTF](JetGothic-TW.ttf) · [OTF](JetGothic-TW.otf) · [WOFF](JetGothic-TW.woff)
-- **일본판 전체 글꼴**：[TTF](JetGothic-JP.ttf) · [OTF](JetGothic-JP.otf) · [WOFF](JetGothic-JP.woff)
+- **대만판 전체 글꼴**：[TTF](JetGothic-TW.ttf) · [OTF](JetGothic-TW.otf) · [WOFF](JetGothic-TW.woff) · [WOFF2](JetGothic-TW.woff2)
+- **일본판 전체 글꼴**：[TTF](JetGothic-JP.ttf) · [OTF](JetGothic-JP.otf) · [WOFF](JetGothic-JP.woff) · [WOFF2](JetGothic-JP.woff2)
 - [라이선스 안내](../../licenses/LICENSE-GUIDE.md)
 
 ## English
@@ -42,6 +42,6 @@
 
 Version: 0.60 (TW and JP editions).
 
-- **TW edition**: [TTF](JetGothic-TW.ttf) · [OTF](JetGothic-TW.otf) · [WOFF](JetGothic-TW.woff)
-- **JP edition**: [TTF](JetGothic-JP.ttf) · [OTF](JetGothic-JP.otf) · [WOFF](JetGothic-JP.woff)
+- **TW edition**: [TTF](JetGothic-TW.ttf) · [OTF](JetGothic-TW.otf) · [WOFF](JetGothic-TW.woff) · [WOFF2](JetGothic-TW.woff2)
+- **JP edition**: [TTF](JetGothic-JP.ttf) · [OTF](JetGothic-JP.otf) · [WOFF](JetGothic-JP.woff) · [WOFF2](JetGothic-JP.woff2)
 - [License guide](../../licenses/LICENSE-GUIDE.md)
